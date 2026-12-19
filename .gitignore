@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.zip
+.idea/
+.vscode/
+nbproject/
+build/
+config/db.properties
+*.log

@@ -1,7 +1,55 @@
 # CONTRIBUTING.md — Quy tắc làm việc nhóm
 
-Quy tắc đầy đủ nằm ở `Thong_tin_va_Quy_tac/QUY-TAC-REPO-MOI.md` (ngoài repo, tài liệu
-nhóm). File này tóm tắt phần cần nhớ hằng ngày.
+Quy tắc đầy đủ nằm ở `docs/QUY-TAC-REPO-MOI.md` (phân công: `docs/PHAN-CONG-4-THANH-VIEN.md`,
+kế hoạch: `docs/KE-HOACH-NGAY-VA-TUAN-4-THANH-VIEN.md`, mục tiêu: `docs/MUC-TIEU-DO-AN.md`).
+File này tóm tắt phần cần nhớ hằng ngày.
+
+## 0. Bắt đầu cho thành viên mới (làm một lần sau khi clone)
+
+1. Clone repo (cần đã Accept lời mời collaborator):
+
+   ```bash
+   git clone https://github.com/WRTruong/26-27-HK1B-T6-CA34-23DTHE4_NHOM02.git
+   cd 26-27-HK1B-T6-CA34-23DTHE4_NHOM02
+   ```
+
+2. Đặt danh tính commit (xem mục 2):
+
+   ```bash
+   git config --local user.name "<MSSV>_<HoVaTen>"
+   git config --local user.email "<email_sinh_vien>"
+   ```
+
+3. Kiểm tra lại `git config --local user.name` và `git config --local user.email`.
+   Nếu chưa đúng `MSSV_HoTen` thì **không commit** — sửa ngay.
+4. Nhận việc: mở tab **Issues** → **Assigned to me**, đọc mô tả + label + milestone.
+   Mỗi Issue chỉ có 1 assignee; không tự nhận việc của người khác.
+5. Tạo nhánh mới từ `main`:
+
+   ```bash
+   git switch main && git pull --ff-only origin main
+   git switch -c feature/<MSSV>-issue-<số>-<tên_ngắn>
+   ```
+
+6. Làm đúng việc trong Issue; commit nhỏ nhiều lần (`feat:`, `fix:`, `refactor:`,
+   `docs:`); chạy `mvn package` trước khi push.
+7. Push nhánh và mở PR:
+
+   ```bash
+   git push -u origin feature/<MSSV>-issue-<số>-<tên_ngắn>
+   ```
+
+   Trên GitHub chọn **Compare & pull request** (base `main`), mô tả làm gì + cách chạy thử
+   + `Closes #<số>` + ảnh chụp màn hình.
+8. Chờ người review chéo bấm **Approve** (TV1↔TV2, TV3↔TV4); không tự approve.
+   Trưởng là người bấm **merge** (Rebase and merge hoặc Create a merge commit;
+   không dùng Squash and merge).
+9. Sau khi merge: xoá nhánh, về `main` lấy code mới:
+
+   ```bash
+   git switch main && git pull --ff-only origin main
+   ```
+
 
 ## 1. Nhánh
 

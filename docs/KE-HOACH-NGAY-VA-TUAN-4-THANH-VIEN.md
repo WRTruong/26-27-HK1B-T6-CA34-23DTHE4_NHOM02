@@ -30,6 +30,11 @@ nghỉ 1–2/1/2027, buổi 8 = 8/1/2027, buổi 9 = 9/1/2027 (hạn lớp nộp
 14/1/2027 (dự phòng).** Thời gian code thật: **21/12/2026 → 6/1/2027**; đóng băng code
 ngày 6/1, nộp báo cáo + slide + video ngày 7/1 (trước buổi 8).
 
+**Tuần 1–5 (buổi 1–5) chỉ học và làm thủ tục, đã qua; dự án bắt đầu thực sự từ tuần 6
+(21/12/2026).** Tuần 6–7 (21–26/12) là toàn bộ thời gian trên lớp: 21–24/12 dựng khung,
+25/12 (buổi 6) chốt giao thức, 26/12 (buổi 7) ghép tích hợp lần đầu; sau đó tự làm ở nhà
+đến 7/1.
+
 | Ngày | Việc chung | Ai chính |
 |---|---|---|
 | 21–24/12/2026 (T2–T5) | Dựng khung từng phần: `Protocol`/`Metric` + test, `MetricCollector`, `AgentServer`, `AgentConnection`, `MonitorManager`, `Main`, `MonitorFrame` (dữ liệu giả), `Config`, `Db`/`MetricDao` | Cả nhóm |

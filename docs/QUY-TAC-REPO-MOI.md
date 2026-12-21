@@ -8,7 +8,7 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 ## 1. Repo và nhánh
 
 - Tên repo: `26-27-HK1B-T6-CA34-23DTHE4_NHOM02` (mã lớp `26-27-HK1B-T6-CA34-23DTHE4` + `_NHOM02`).
-- Nhánh chính duy nhất: `main` (Protected — cấm push trực tiếp, bắt buộc PR + 1 approve).
+- Nhánh chính duy nhất: `main` (Protected — cấm push trực tiếp, bắt buộc PR + 1 người khác nhận xét và approve).
 - Không dùng `dev`, `feat/agent`, `feat/ui`... như repo cũ. Mỗi Issue 1 nhánh mới từ
   `main`: `feature/<MSSV>-issue-<số>-<tên_ngắn>` (chữ thường, không dấu, gạch nối).
 - Sau khi merge: xoá nhánh; Issue tiếp theo tạo nhánh mới từ `main` mới nhất.
@@ -16,14 +16,15 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 
 ## 2. Danh tính khi commit
 
-- Mỗi người cấu hình **một lần trên máy mình, ngay sau khi clone, trước commit đầu tiên**:
+- Mỗi người cấu hình **một lần trên máy cá nhân, ngay sau khi clone, trước commit đầu tiên**:
   ```bash
-  git config --local user.name "2380603624_NguyenDinhHoa"
-  git config --local user.email "<email_sinh_vien>"
+  git config --global user.name "2380603624_NguyenDinhHoa"
+  git config --global user.email "<email_sinh_vien>"
   ```
-  Dùng `--local` để không ảnh hưởng dự án khác; không đổi username GitHub.
+  Dùng `--global` theo quy trình của giảng viên (cấu hình trên máy cá nhân); mọi repo trên
+  máy dùng chung danh tính này. Không đổi username GitHub.
 - Kiểm tra trước khi commit: `git log -1 --format="%an <%ae>"` (commit đầu chưa có thì
-  xem `git config --local user.name`).
+  xem `git config --global user.name`).
 - Không commit thay người khác, không sửa `--author`, không dùng tài khoản người khác.
 - Email nên nằm trong tài khoản GitHub của người đó để GitHub liên kết đóng góp.
 
@@ -49,7 +50,7 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 
 - Mỗi PR phải có mô tả: **làm gì, ảnh hưởng module nào, cách chạy thử, `Closes #<số>`**,
   kèm **ảnh chụp màn hình** chứng minh đã chạy thành công.
-- Bắt buộc **ít nhất 1 thành viên khác** review, nhận xét và bấm **Approve**.
+- Bắt buộc **ít nhất 1 thành viên khác** review: để lại **nhận xét** (comment) trên PR, sau đó mới bấm **Approve**.
 - Cấm tự mở PR rồi tự Approve; tác giả không tự merge.
 - Trưởng (TV1) là người bấm merge vào `main` sau khi đã có approve.
 - Kiểu merge: chọn **Rebase and merge** (giữ nguyên author `MSSV_HoTen` của từng
@@ -105,7 +106,7 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 
 | Tình huống | Cách xử lý |
 |---|---|
-| Sai tên/email khi commit | Sửa `git config --local`, commit sau đúng; không viết lại lịch sử đã push |
+| Sai tên/email khi commit | Sửa `git config --global`, commit sau đúng; không viết lại lịch sử đã push |
 | Lỡ commit `target/` | `git rm -r --cached target` rồi commit lại |
 | Lỡ commit `config/db.properties` có mật khẩu | Đổi mật khẩu SQL Server ngay, không chỉ xoá file |
 | Push bị từ chối (nhánh trên GitHub mới hơn) | `git pull --rebase origin main` rồi push lại |
@@ -114,7 +115,7 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 
 ## 11. Việc bị cấm
 
-- Push trực tiếp vào `main`; merge khi chưa có approve; tự approve PR của mình.
+- Push trực tiếp vào `main`; merge khi chưa có approve; tự approve PR của mình; Approve mà không để lại nhận xét.
 - Force-push `main`.
 - Commit thay người khác hoặc gộp code người khác vào commit của mình.
 - Thêm dependency/plugin ngoài `mssql-jdbc` và compiler/shade đã có.

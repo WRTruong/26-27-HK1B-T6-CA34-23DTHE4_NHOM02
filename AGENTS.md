@@ -75,11 +75,11 @@ Repo này là đồ án môn **Lập trình mạng máy tính**. Khi sinh code, 
 
 ## Trước khi commit
 
-- Kiểm tra `git config --local user.name` phải là `MSSV_HoTen` của thành viên phụ trách
-  (ví dụ `2380603624_NguyenDinhHoa`) và `git config --local user.email` là email của chính
+- Kiểm tra `git config --global user.name` phải là `MSSV_HoTen` của thành viên phụ trách
+  (ví dụ `2380603624_NguyenDinhHoa`) và `git config --global user.email` là email của chính
   thành viên đó; không dùng tên AI, tên tài khoản GitHub hay tên máy.
 - Không tự chạy `git commit`/`git push` thay thành viên. Nếu được phép commit mà tên/email
-  chưa đúng, dừng lại và nhắc thành viên đặt lại bằng `git config --local ...`.
+  chưa đúng, dừng lại và nhắc thành viên đặt lại bằng `git config --global ...`.
 - Chạy `mvn package` và chỉ commit khi build qua, không còn lỗi biên dịch.
 - Chạy `MetricRoundTripTest` nếu có sửa `Metric` hoặc `Protocol`.
 - Đọc lại toàn bộ code AI sinh ra, hiểu và giải thích được từng đoạn trước khi commit.

@@ -13,14 +13,14 @@ File này tóm tắt phần cần nhớ hằng ngày.
    cd 26-27-HK1B-T6-CA34-23DTHE4_NHOM02
    ```
 
-2. Đặt danh tính commit (xem mục 2):
+2. Đặt danh tính commit (xem mục 2) — cấu hình một lần trên máy cá nhân:
 
    ```bash
-   git config --local user.name "<MSSV>_<HoVaTen>"
-   git config --local user.email "<email_sinh_vien>"
+   git config --global user.name "<MSSV>_<HoVaTen>"
+   git config --global user.email "<email_sinh_vien>"
    ```
 
-3. Kiểm tra lại `git config --local user.name` và `git config --local user.email`.
+3. Kiểm tra lại `git config --global user.name` và `git config --global user.email`.
    Nếu chưa đúng `MSSV_HoTen` thì **không commit** — sửa ngay.
 4. Nhận việc: mở tab **Issues** → **Assigned to me**, đọc mô tả + label + milestone.
    Mỗi Issue chỉ có 1 assignee; không tự nhận việc của người khác.
@@ -41,7 +41,7 @@ File này tóm tắt phần cần nhớ hằng ngày.
 
    Trên GitHub chọn **Compare & pull request** (base `main`), mô tả làm gì + cách chạy thử
    + `Closes #<số>` + ảnh chụp màn hình.
-8. Chờ người review chéo bấm **Approve** (TV1↔TV2, TV3↔TV4); không tự approve.
+8. Chờ người review chéo để lại **nhận xét** rồi bấm **Approve** (TV1↔TV2, TV3↔TV4); không tự approve.
    Trưởng là người bấm **merge** (Rebase and merge hoặc Create a merge commit;
    không dùng Squash and merge).
 9. Sau khi merge: xoá nhánh, về `main` lấy code mới:
@@ -53,21 +53,21 @@ File này tóm tắt phần cần nhớ hằng ngày.
 
 ## 1. Nhánh
 
-- `main` — nhánh chính duy nhất, **được bảo vệ**: cấm push trực tiếp, bắt buộc PR + 1 approve.
+- `main` — nhánh chính duy nhất, **được bảo vệ**: cấm push trực tiếp, bắt buộc PR + 1 người khác nhận xét và approve.
 - Mỗi Issue 1 nhánh mới từ `main`: `feature/<MSSV>-issue-<số>-<tên_ngắn>`
   (ví dụ `feature/2380603624-issue-8-agent-connection`).
 - Sau khi merge: xoá nhánh; việc tiếp theo tạo nhánh mới từ `main`.
 
 ## 2. Danh tính khi commit
 
-Đặt **một lần** trên máy mình, ngay sau khi clone, trước commit đầu tiên:
+Đặt **một lần** trên máy cá nhân (`--global`, áp dụng cho mọi repo trên máy), ngay sau khi clone, trước commit đầu tiên:
 
 ```bash
-git config --local user.name "2380603624_NguyenDinhHoa"
-git config --local user.email "<email_sinh_vien>"
+git config --global user.name "2380603624_NguyenDinhHoa"
+git config --global user.email "<email_sinh_vien>"
 ```
 
-Kiểm tra: `git log -1 --format="%an <%ae>"`. Không commit thay người khác.
+Kiểm tra: `git log -1 --format="%an <%ae>"` hoặc `git config --global user.name`. Không commit thay người khác.
 
 ## 3. Ai sở hữu phần nào
 
@@ -90,7 +90,7 @@ Không commit vào thư mục người khác. File dùng chung (`pom.xml`, `.git
   `nbproject/`, `build/`, `config/db.properties`, `*.log`.
 - PR vào `main`: mô tả làm gì + ảnh hưởng module nào + cách chạy thử + `Closes #<số>`
   + **ảnh chụp màn hình** chứng minh đã chạy.
-- **Ít nhất 1 người khác Approve**; không tự approve; Trưởng bấm merge.
+- **Ít nhất 1 người khác review: để lại nhận xét, sau đó bấm Approve**; không tự approve; Trưởng bấm merge.
 - Review chéo cố định: TV1↔TV2, TV3↔TV4.
 
 ## 5. Trước khi mở PR

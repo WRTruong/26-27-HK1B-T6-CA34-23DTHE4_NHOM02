@@ -61,9 +61,9 @@ Mức để đạt điểm cao và trả lời được phản biện — đúng
    - các lớp test có `main()`: `MetricRoundTripTest`, `AgentHandshakeTest`,
      `MonitorCoreTest`, `MetricDaoTest`, demo UI; biên bản lỗi + người sửa theo `CHECKLIST.md`;
    - chạy dài (agent 2 giờ, monitor 2 giờ) chứng minh không rò rỉ thread/socket/memory.
-8. **Hồ sơ hoàn chỉnh:** code đóng băng sau buổi 7 (tag `v1.0`, Release kèm báo cáo +
-   slide), báo cáo đủ chương theo mẫu khoa, slide đồng bộ, video demo dự phòng, mỗi
-   thành viên trả lời được 3 câu về phần mình.
+8. **Hồ sơ hoàn chỉnh:** code đóng băng ngày 6/1/2027 (tag `v1.0`, Release kèm báo cáo +
+   slide), nộp hồ sơ 7/1/2027; báo cáo đủ chương theo mẫu khoa, slide đồng bộ, video demo
+   dự phòng, mỗi thành viên trả lời được 3 câu về phần mình.
 
 ## 3. Sản phẩm bàn giao theo từng thành viên
 
@@ -76,8 +76,8 @@ Mức để đạt điểm cao và trả lời được phản biện — đúng
 - `MetricCollector` (CPU, RAM, số socket), `AgentServer` (mỗi 2 giây gửi cho nhiều
   monitor, kiểm token), `HeartbeatSender` (UDP mỗi 2 giây).
 - `AgentHandshakeTest` (12 ca), ảnh chụp Wireshark, log/soak 2 giờ.
-- Việc Trưởng: repo + bảo vệ nhánh, duyệt + merge PR, tag `v0.5` (cuối tuần 5) và
-  `v1.0` (buổi 7), Release, rà commit cả nhóm thứ 7.
+- Việc Trưởng: repo + bảo vệ nhánh, duyệt + merge PR, tag `v0.5` (27/12/2026) và
+  `v1.0` (6/1/2027), Release, rà commit cả nhóm thứ 7.
 - Báo cáo: chương giao thức & Agent (bảng trường, sơ đồ TCP/UDP, ảnh Wireshark).
 
 ### TV2 — Nguyễn Đình Hoà (Monitor core · `monitor/core/`)
@@ -124,6 +124,6 @@ Mức để đạt điểm cao và trả lời được phản biện — đúng
 | Mốc | Khi nào | Điều kiện đạt |
 |---|---|---|
 | Nộp phiếu đăng ký đề tài | Buổi 2 (hạn lớp: hết buổi 3) | Phiếu 9 mục đã nộp |
-| Ghép tích hợp lần đầu | Cuối tuần 5 | 1 monitor + 3 agent, bảng 3 dòng thật, tắt 1 agent → OFFLINE, tag `v0.5` |
-| Hoàn thiện + chạy thật | Cuối tuần 6 | Timeout/reconnect, biểu đồ, cảnh báo, 2 máy, Wireshark |
-| Đóng băng code + nộp bài | Sau thứ 5 tuần 7 (hạn lớp: hết buổi 9) | Tag `v1.0`; báo cáo + slide + video + phiếu thuyết minh + source đã nộp |
+| Ghép tích hợp lần đầu | 26–27/12/2026 (buổi 7) | 1 monitor + 3 agent, bảng 3 dòng thật, tắt 1 agent → OFFLINE, tag `v0.5` |
+| Hoàn thiện + chạy thật | 1–5/1/2027 | Timeout/reconnect, biểu đồ, cảnh báo, 2 máy, Wireshark |
+| Đóng băng code + nộp bài | Đóng băng 6/1/2027; nộp 7/1/2027 (hạn lớp: hết buổi 9 — 9/1/2027) | Tag `v1.0`; báo cáo + slide + video + phiếu thuyết minh + source đã nộp |

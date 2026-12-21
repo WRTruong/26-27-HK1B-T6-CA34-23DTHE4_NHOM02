@@ -34,7 +34,8 @@ Repo này là đồ án môn **Lập trình mạng máy tính**. Khi sinh code, 
 - `Metric`, `Protocol`, `Main.java` là file dùng chung: muốn đổi thì mô tả lý do trong PR
   và báo cả nhóm, không sửa lặng lẽ.
 - Không tạo tài liệu mới ngoài `README.md`, `PROTOCOL.md`, `AGENTS.md`, `CONTRIBUTING.md`,
-  `CHECKLIST.md`. Không thêm file `.md` phụ, không thêm thư mục `docs/` khi chưa được giao.
+  `CHECKLIST.md` và thư mục `docs/`. Không thêm file `.md` phụ khác hay thư mục tài liệu
+  khác; `docs/` chỉ sửa khi Issue được giao.
 - Không commit `.idea/`, `.vscode/`, `nbproject/`, `build/`, `config/db.properties`.
 
 ## Cấu hình và bảo mật
@@ -74,6 +75,11 @@ Repo này là đồ án môn **Lập trình mạng máy tính**. Khi sinh code, 
 
 ## Trước khi commit
 
+- Kiểm tra `git config --local user.name` phải là `MSSV_HoTen` của thành viên phụ trách
+  (ví dụ `2380603624_NguyenDinhHoa`) và `git config --local user.email` là email của chính
+  thành viên đó; không dùng tên AI, tên tài khoản GitHub hay tên máy.
+- Không tự chạy `git commit`/`git push` thay thành viên. Nếu được phép commit mà tên/email
+  chưa đúng, dừng lại và nhắc thành viên đặt lại bằng `git config --local ...`.
 - Chạy `mvn package` và chỉ commit khi build qua, không còn lỗi biên dịch.
 - Chạy `MetricRoundTripTest` nếu có sửa `Metric` hoặc `Protocol`.
 - Đọc lại toàn bộ code AI sinh ra, hiểu và giải thích được từng đoạn trước khi commit.

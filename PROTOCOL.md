@@ -4,7 +4,7 @@ Tài liệu này là **chuẩn duy nhất** cho định dạng bản tin và lu�
 Server và Monitoring Client. Mọi thay đổi giao thức phải sửa file này trước, sau đó mở
 PR và được cả nhóm thống nhất.
 
-- Phiên bản: **v1 (giai đoạn khung dự án)**
+- Phiên bản: **v1**
 - Bên gửi chỉ số: **Agent Server** (máy bị giám sát)
 - Bên nhận: **Monitoring Client** (máy quản trị, chủ động kết nối)
 
@@ -106,8 +106,8 @@ HELLO <token>\n
 - Chu kỳ: **2000 ms** (`Protocol.HEARTBEAT_INTERVAL_MS`).
 - UDP không đảm bảo tới nơi: mất gói thì bỏ qua, lần sau gửi lại. Không có ACK, không
   truyền lại.
-- Giai đoạn khung: agent đã gửi heartbeat (kiểm chứng được bằng Wireshark), **monitor
-  chưa mở cổng UDP lắng nghe** — phần này để TV2 làm cùng timeout/reconnect.
+- Giai đoạn hiện tại: agent đã gửi heartbeat (kiểm chứng được bằng Wireshark); **monitor
+  chưa mở cổng UDP lắng nghe** — TV2 làm cùng timeout/reconnect.
 
 ## 6. Giá trị mặc định
 
@@ -133,7 +133,7 @@ trên Linux, API winsock trên Windows). Con số này nhỏ (0–3 khi demo) nh
 
 ## 8. Hành vi khi mất kết nối
 
-| Tình huống | Hành vi hiện tại (giai đoạn khung) | Việc còn lại |
+| Tình huống | Hành vi hiện tại | Việc còn lại |
 |---|---|---|
 | Agent tắt | Monitor nhận `readLine() == null` hoặc timeout, thread kết nối kết thúc, in log | TV2: đánh dấu OFFLINE, tự kết nối lại sau `RECONNECT_DELAY_MS` |
 | Agent không gửi bản tin > 10 s | Monitor ném `SocketTimeoutException`, in log | TV2: chuyển OFFLINE trên giao diện |

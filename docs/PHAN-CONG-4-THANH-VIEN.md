@@ -6,7 +6,12 @@ Agent – Monitor, truyền chỉ số qua TCP/UDP**
 Nhóm 4 người · Java 22 (JDK 22.0.x) · Maven · Swing · lưu trữ SQL Server (JDBC)
 
 Lịch lớp: **buổi 1–3 đăng ký nhóm và đề tài (hạn nộp phiếu: hết buổi 03) · thực hiện buổi 1 → hết buổi 09 ·
-buổi 8, 9, 10 báo cáo.**
+buổi 8, 9, 10 báo cáo (8/1, 9/1, 14/1/2027).**
+
+> **Lịch chốt 21/12/2026:** buổi 6 = 25/12/2026, buổi 7 = 26/12/2026, buổi 8 = 8/1/2027,
+> buổi 9 = 9/1/2027 (hạn nộp báo cáo), buổi 10 = 14/1/2027. Code **đóng băng 6/1/2027**;
+> báo cáo + slide + video nộp **7/1/2027**. Chỗ ghi "Buổi 7" là việc làm trước khi đóng
+> băng (4–6/1); lịch theo ngày ở `KE-HOACH-NGAY-VA-TUAN-4-THANH-VIEN.md` mục 0.
 
 ---
 
@@ -44,7 +49,7 @@ với phiếu thì dùng **tên**, đừng dùng số — nếu không sẽ tư�
   sau khi merge thì xoá nhánh.
 - Là người **bấm merge** PR vào `main` sau khi có 1 approve (Rebase and merge hoặc
   Create a merge commit; không Squash and merge). Tác giả chỉ push và mở PR.
-- Tạo tag `v0.5` (cuối tuần 5) và `v1.0` (buổi 7); tạo Release đính kèm báo cáo + slide.
+- Tạo tag `v0.5` (27/12/2026) và `v1.0` (6/1/2027); tạo Release đính kèm báo cáo + slide.
 - Thứ 7 rà số commit của cả nhóm (lệnh và cách đọc ở `docs/QUY-TAC-REPO-MOI.md`
   mục 8) để biết ai tuần này chưa commit.
 
@@ -153,27 +158,29 @@ phần của TV4 **không** nhận thêm việc Git — việc Git thuộc trư�
 
 ---
 
-## 6. Mốc chung 10 buổi
+## 6. Mốc chung theo lịch chốt (21/12/2026)
 
-| Buổi | Việc chung | Ai chịu trách nhiệm chính |
-|---|---|---|
-| 01 | **Đăng ký nhóm**, chốt đề tài, chia phần | Cả nhóm |
-| 02 | **Đăng ký đề tài (nộp phiếu — hạn lớp: hết buổi 03)**; tạo repo + bảo vệ `main` + Issue; chốt `PROTOCOL.md` v1 | TV1 (repo) + TV4 (config mẫu) |
-| 03 | `Metric`/`Protocol` xong, agent đọc được CPU/RAM; UI khung; `Config` chạy | TV1, TV3, TV4 |
-| 04 | Agent gửi số liệu thật; monitor đọc và parse được; ghi được vào SQL Server | TV1, TV2, TV4 |
-| 05 | **Ghép tích hợp lần đầu** — 1 monitor + 3 agent (mốc quan trọng) | Cả nhóm |
-| 06 | Timeout/reconnect, biểu đồ, cảnh báo; bắt tay `HELLO` + token; chạy 2 máy; Wireshark | TV1 + TV2 |
-| 07 | **Đóng băng code**; kiểm thử theo checklist; nộp báo cáo + slide + phiếu thuyết minh (hạn lớp: hết buổi 09, nhóm chốt sớm hai buổi) | TV4 + cả nhóm |
-| 08 | Báo cáo đợt 1 | Cả nhóm |
-| 09 | Báo cáo đợt 2 — **hạn nộp báo cáo của lớp** | Cả nhóm |
-| 10 | Báo cáo cuối, phản biện | Cả nhóm |
+| Ngày | Buổi | Việc chung | Ai chịu trách nhiệm chính |
+|---|---|---|---|
+| 21–24/12/2026 | — | `Metric`/`Protocol` + test; `MetricCollector`; `AgentServer`; `AgentConnection` + `MonitorManager` + `Main`; UI khung; `Config`; `Db`/`MetricDao` | Cả nhóm |
+| 25/12/2026 | 06 | Chốt `PROTOCOL.md` v1; ghép thử monitor + 1 agent; sửa lỗi | TV1 + TV2 |
+| 26–27/12/2026 | 07 | **Ghép tích hợp lần đầu** — 1 monitor + 3 agent; tag `v0.5` (muộn nhất 27/12) | Cả nhóm |
+| 28–31/12/2026 | — | Timeout/reconnect, UDP heartbeat, bắt tay `HELLO` + token, biểu đồ, cảnh báo, script 3 agent, `README`/`CHECKLIST` | Cả nhóm |
+| 1–3/1/2027 | — | Chạy 2 máy + mở firewall, ảnh Wireshark, sửa lỗi | TV1 + TV4 |
+| 4–5/1/2027 | — | Soak 2 giờ, rà code, viết chương báo cáo, format báo cáo, làm slide | Cả nhóm |
+| 6/1/2027 | — | **Đóng băng code**, tag `v1.0` + Release, quay video demo dự phòng | TV1 + TV4 |
+| 7/1/2027 | — | **Nộp** báo cáo + slide + phiếu thuyết minh + link GitHub; tập demo | TV4 + cả nhóm |
+| 8/1/2027 | 08 | Báo cáo đợt 1 | Cả nhóm |
+| 9/1/2027 | 09 | Báo cáo đợt 2 — **hạn nộp báo cáo của lớp** | Cả nhóm |
+| 14/1/2027 | 10 | Dự phòng: báo cáo cuối, phản biện | Cả nhóm |
 
-**Luật quan trọng:** code **đóng băng từ sau buổi 7**. Buổi 8–10 chỉ trình bày và trả lời
-câu hỏi, không sửa code nữa (trừ lỗi làm demo không chạy được).
+**Luật quan trọng:** code **đóng băng từ 6/1/2027** (trước buổi 8). Buổi 8–10 (8–9/1,
+14/1) chỉ trình bày và trả lời câu hỏi, không sửa code nữa (trừ lỗi làm demo không chạy
+được).
 
 **Hai hạn chót của lớp (theo đề cương):** nộp phiếu đăng ký đề tài **hết buổi 03**; nộp
-báo cáo **hết buổi 09**. Nhóm đặt hạn nội bộ sớm hơn (phiếu ở buổi 2, báo cáo ở buổi 7)
-vì có thể bị gọi báo cáo ngay buổi 08.
+báo cáo **hết buổi 09 (9/1/2027)**. Nhóm đặt hạn nội bộ sớm hơn: báo cáo nộp **7/1/2027**,
+trước buổi 8 (8/1/2027).
 
 Lịch chi tiết từng ngày trong tuần (T2 → CN) nằm ở `KE-HOACH-NGAY-VA-TUAN-4-THANH-VIEN.md`
 mục 3; mục này chỉ giữ mốc và người chịu trách nhiệm.
@@ -227,14 +234,14 @@ video demo.
 
 ### 7.3. Phân bổ theo tuần (*để đường commit trải đều*)
 
-| Tuần | TV1 | TV2 | TV3 | TV4 |
+| Giai đoạn | TV1 | TV2 | TV3 | TV4 |
 |---|---|---|---|---|
-| 2 | 3 (repo, `Metric`, `PROTOCOL`) | 2 (khung `AgentConnection`, sơ đồ lớp) | 2 (khung `JFrame`+`JTable`) | 2 (`schema.sql`, `Config`) |
-| 3 | 4 (collector, server) | 3 (parse, manager) | 4 (cột, dữ liệu giả) | 3 (`Db`, `MetricDao`) |
-| 4 | 3 (UDP, nhiều client, lỗi) | 3 (timeout, reconnect) | 3 (dữ liệu thật, màu) | 3 (batch, script) |
-| 5 | 2 (sửa lỗi ghép) | 2 | 2 | 2 (sửa lỗi, `README`) |
-| 6 | 3 (token, Wireshark, 2 máy) | 2 | 2 (biểu đồ) | 3 (`CHECKLIST`, kiểm thử) |
-| 7 | 2 (chương, đóng băng) | 2 (chương) | 2 (ảnh, chương) | 2 (báo cáo, video) |
+| 21–24/12 | 3 (repo, `Metric`, `PROTOCOL`) | 2 (khung `AgentConnection`, sơ đồ lớp) | 2 (khung `JFrame`+`JTable`) | 2 (`schema.sql`, `Config`) |
+| 25–27/12 | 4 (collector, server) | 3 (parse, manager) | 4 (cột, dữ liệu giả) | 3 (`Db`, `MetricDao`) |
+| 28–31/12 | 3 (UDP, nhiều client, lỗi) | 3 (timeout, reconnect) | 3 (dữ liệu thật, màu) | 3 (batch, script) |
+| 1–3/1 | 2 (sửa lỗi ghép) | 2 | 2 | 2 (sửa lỗi, `README`) |
+| 4–6/1 | 3 (token, Wireshark, 2 máy) | 2 | 2 (biểu đồ) | 3 (`CHECKLIST`, kiểm thử) |
+| 7–9/1 | 2 (chương, đóng băng) | 2 (chương) | 2 (ảnh, chương) | 2 (báo cáo, video) |
 
 ### 7.4. Ba điều cần nhớ về khối lượng commit
 

@@ -90,8 +90,8 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 
 - Mỗi người: 1–2 commit/ngày, tối thiểu 2–3 commit/tuần; ít nhất 1 PR/tuần.
 - Thứ 7 hằng tuần Trưởng chạy `git shortlog -sne --all` để biết ai chưa commit.
-- Mốc: cuối tuần 5 (4/1) tag `v0.5`; tuần 7 (14/1) đóng băng code, tag `v1.0` + Release
-  đính kèm báo cáo + slide.
+- Mốc (lịch chốt 21/12/2026): 27/12/2026 tag `v0.5`; 6/1/2027 đóng băng code, tag `v1.0`
+  + Release đính kèm báo cáo + slide; 7/1/2027 nộp báo cáo; báo cáo buổi 8–9 (8–9/1/2027).
 - Không để việc dồn vào 1–2 ngày trước hạn nộp.
 
 ## 9. Giải thích code (bảo vệ cuối kỳ)

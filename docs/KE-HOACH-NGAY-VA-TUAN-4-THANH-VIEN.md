@@ -23,30 +23,33 @@ Bản đồ tổng thể (ai sở hữu thư mục nào, chương báo cáo nào
 
 ---
 
-## 0. Ánh xạ tuần ↔ buổi
+## 0. Lịch thực tế (chốt ngày 21/12/2026)
 
-Mỗi tuần ứng với một buổi học. Nếu lớp bạn học 2 buổi/tuần thì nén mỗi tuần dưới đây
-còn 3–4 ngày — thứ tự công việc giữ nguyên, chỉ gấp đôi tốc độ.
+Lớp học 2 buổi/tuần (thứ 6, thứ 7). Lịch chốt: **buổi 6 = 25/12/2026, buổi 7 = 26/12/2026,
+nghỉ 1–2/1/2027, buổi 8 = 8/1/2027, buổi 9 = 9/1/2027 (hạn lớp nộp báo cáo), buổi 10 =
+14/1/2027 (dự phòng).** Thời gian code thật: **21/12/2026 → 6/1/2027**; đóng băng code
+ngày 6/1, nộp báo cáo + slide + video ngày 7/1 (trước buổi 8).
 
-| Tuần | Buổi | Trọng tâm |
+| Ngày | Việc chung | Ai chính |
 |---|---|---|
-| 1 | Buổi 1 | Đăng ký nhóm, chốt đề tài, chia phần |
-| 2 | Buổi 2 | **Nộp phiếu đăng ký đề tài** (hạn lớp: hết buổi 3) + dựng khung repo |
-| 3 | Buổi 3 | Giao thức chạy được; agent đọc số liệu; UI khung |
-| 4 | Buổi 4 | Agent gửi số thật; monitor đọc được; ghi được vào SQL Server |
-| 5 | Buổi 5 | **Ghép tích hợp lần đầu** (mốc quan trọng nhất) |
-| 6 | Buổi 6 | Timeout/reconnect, biểu đồ, cảnh báo, chạy 2 máy |
-| 7 | Buổi 7 | **Đóng băng code**, kiểm thử, chốt báo cáo + video (nộp bản cuối; hạn lớp: hết buổi 9) |
-| 8 | Buổi 8 | Báo cáo đợt 1 — nhóm có thể bị gọi ngay buổi này, nên hạn thật là trước buổi 8 |
-| 9 | Buổi 9 | Báo cáo đợt 2 |
-| 10 | Buổi 10 | Báo cáo cuối, phản biện |
+| 21–24/12/2026 (T2–T5) | Dựng khung từng phần: `Protocol`/`Metric` + test, `MetricCollector`, `AgentServer`, `AgentConnection`, `MonitorManager`, `Main`, `MonitorFrame` (dữ liệu giả), `Config`, `Db`/`MetricDao` | Cả nhóm |
+| 25/12/2026 — **Buổi 6** | Chốt `PROTOCOL.md` v1; ghép thử monitor + 1 agent; sửa lỗi | TV1 + TV2 |
+| 26/12/2026 — **Buổi 7** | **Ghép tích hợp lần đầu**: 1 monitor + 3 agent, bảng 3 dòng thật; chốt bản chạy được, tag `v0.5` (muộn nhất 27/12) | Cả nhóm |
+| 28–31/12/2026 | Hoàn thiện: timeout/reconnect, UDP heartbeat, bắt tay token, biểu đồ, cảnh báo, script 3 agent, `README`/`CHECKLIST` | Cả nhóm |
+| 1–3/1/2027 | Chạy 2 máy + mở firewall, ảnh Wireshark, sửa lỗi | TV1 + TV4 |
+| 4–5/1/2027 | Soak 2 giờ, rà code + xoá `TODO`, viết chương báo cáo, format báo cáo, làm slide | Cả nhóm |
+| 6/1/2027 (T4) | **Đóng băng code**, tag `v1.0` + Release, quay video demo dự phòng | TV1 + TV4 |
+| 7/1/2027 (T5) | **Nộp** báo cáo + slide + phiếu thuyết minh + link GitHub; tập demo | TV4 + cả nhóm |
+| 8/1/2027 (T6) — **Buổi 8** | Báo cáo đợt 1 | Cả nhóm |
+| 9/1/2027 (T7) — **Buổi 9** | Báo cáo đợt 2 — **hạn nộp báo cáo của lớp** | Cả nhóm |
+| 14/1/2027 (T5) — **Buổi 10** | Dự phòng: báo cáo cuối, phản biện | Cả nhóm |
 
-**Đề cho tới hết buổi 09, nhưng nhóm tự đặt hạn ở buổi 7.** Lý do: buổi 8, 9, 10 đều là
-báo cáo nên có thể bị gọi ngay buổi 8; cộng thêm 5 tuần code thật (buổi 3–7) là vừa đủ,
-không dư. Buổi 1–2 là thủ tục giấy tờ — nên khung repo phải xong ngay trong buổi 2 và
-tuần 2 đã phải bắt đầu code.
+**Đề cho tới hết buổi 09 (9/1/2027), nhưng nhóm chốt hạn nội bộ là 7/1/2027** vì buổi 8
+(8/1) đã phải báo cáo. Các bảng "TUẦN 1–7" ở mục 3 lập lúc đầu theo 1 tuần/buổi; từ
+21/12/2026 dùng lịch trong bảng trên: dồn nội dung tuần 1–4 vào 21–24/12, tuần 5 vào
+25–27/12, tuần 6 vào 28/12–5/1, tuần 7 vào 6–7/1. Thứ tự công việc giữ nguyên.
 
-Ai chịu trách nhiệm chính ở từng buổi, và nguyên tắc đóng băng code: xem
+Ai chịu trách nhiệm chính ở từng mốc, và nguyên tắc đóng băng code: xem
 `PHAN-CONG-4-THANH-VIEN.md` mục 6. File này chỉ nói **lịch** và **nhịp làm việc**.
 
 ---
@@ -113,21 +116,25 @@ vào `main`; **TV1 là người bấm merge** sau khi có 1 approve.
 |---|---|---|
 | Chốt đề tài + chia phần + ghi biên bản | Buổi 1 | Cả nhóm |
 | **Nộp phiếu đăng ký đề tài** | Buổi 2 (hạn lớp: hết buổi 3) | Cả nhóm, TV4 nộp |
-| Tạo repo + `.gitignore` + bảo vệ `main` + label/milestone/Issue | Buổi 2 | TV1 |
-| `agents.txt` mẫu + `config/db.properties.example` | Buổi 2 | TV4 |
-| Chốt `PROTOCOL.md` v1 | Buổi 2 | TV1 viết, TV2 review |
-| Viết `README.md` build/run | Buổi 2–3 | TV4 |
-| Ghép tích hợp lần đầu trên `main` | Buổi 5 | Cả nhóm |
-| Chạy thử 2 máy thật (đổi IP, mở firewall) | Buổi 6 | TV1 + TV4 |
-| Quay video demo dự phòng | Buổi 7 | TV4 |
-| **Đóng băng code** | Sau buổi 7 (đề cho tới buổi 9, nhóm chốt sớm) | Cả nhóm |
-| Format báo cáo theo mẫu khoa, ghép chương | Buổi 7 | TV4 |
-| Nộp báo cáo + slide + **phiếu thuyết minh đề tài** + source trên GitHub | Buổi 7 (hạn lớp: hết buổi 9) | TV4 (TV1 đưa link repo + tag `v1.0`) |
-| Tập thuyết trình + chuẩn bị câu hỏi phản biện | Trước buổi 8 | Cả nhóm |
+| Tạo repo + `.gitignore` + bảo vệ `main` + label/milestone/Issue | 21–22/12/2026 | TV1 |
+| `agents.txt` mẫu + `config/db.properties.example` | 21–22/12/2026 | TV4 |
+| Chốt `PROTOCOL.md` v1 | 25/12/2026 (buổi 6) | TV1 viết, TV2 review |
+| Viết `README.md` build/run | 21–24/12/2026 | TV4 |
+| Ghép tích hợp lần đầu trên `main` | 26–27/12/2026 (buổi 7) | Cả nhóm |
+| Chạy thử 2 máy thật (đổi IP, mở firewall) | 1–3/1/2027 | TV1 + TV4 |
+| Quay video demo dự phòng | 6/1/2027 | TV4 |
+| **Đóng băng code** | **6/1/2027** (trước buổi 8 ngày 8/1) | Cả nhóm |
+| Format báo cáo theo mẫu khoa, ghép chương | 4–6/1/2027 | TV4 |
+| Nộp báo cáo + slide + **phiếu thuyết minh đề tài** + source trên GitHub | **7/1/2027** (hạn lớp: hết buổi 9 — 9/1/2027) | TV4 (TV1 đưa link repo + tag `v1.0`) |
+| Tập thuyết trình + chuẩn bị câu hỏi phản biện | 7/1/2027 (trước buổi 8) | Cả nhóm |
 
 ---
 
 ## 3. Kế hoạch chi tiết theo tuần (thứ 2 → chủ nhật)
+
+> **Lịch áp dụng từ 21/12/2026:** xem bảng ở mục 0. Các khối "TUẦN 1–7" dưới đây là nội dung
+> công việc lúc lập kế hoạch (1 tuần/buổi); ngày thực tế theo mục 0 — dồn tuần 1–4 vào
+> 21–24/12, tuần 5 vào 25–27/12, tuần 6 vào 28/12–5/1, tuần 7 vào 6–7/1.
 
 ### TUẦN 1 (buổi 1) — Đăng ký nhóm, chốt đề tài
 
@@ -295,7 +302,7 @@ người đó commit — để tỷ lệ commit trên GitHub phản ánh đúng 
 Lệnh `git shortlog`, cách đọc con số và mốc lành mạnh (3–5 commit/người/tuần) nằm ở
 **`docs/QUY-TAC-REPO-MOI.md` mục 8** — chỉ giữ một bản để không lệch số.
 
-Việc ở đây chỉ là: thứ 7 chạy lệnh đó, ai 0 commit trong tuần thì hỏi ngay, đừng để buổi 7
+Việc ở đây chỉ là: thứ 7 chạy lệnh đó, ai 0 commit trong tuần thì hỏi ngay, đừng để 6/1
 mới biết.
 
 ---
@@ -315,12 +322,12 @@ sẵn nội dung để viết chương "quá trình thực hiện" mà không ph
 
 ## 7. Bốn điều dễ sai nhất (đọc lại mỗi thứ 2)
 
-1. **Tưởng còn nhiều thời gian.** Đề ghi hạn nộp báo cáo là hết buổi 09, nhưng buổi 8 đã
-   có thể bị gọi báo cáo; 5 tuần code (buổi 3–7) là toàn bộ thời gian thật. Buổi 1–2 là
-   giấy tờ — nên khung repo phải xong ngay buổi 2.
-2. **Ai cũng chờ nhau.** Tuần 3–4: TV3 không chờ TV2 (dùng dữ liệu giả), TV2 không chờ TV1
+1. **Tưởng còn nhiều thời gian.** Đề ghi hạn nộp báo cáo là hết buổi 09 (9/1/2027), nhưng
+   buổi 8 (8/1) đã phải báo cáo; thời gian code thật chỉ là 21/12/2026 → 6/1/2027. Việc
+   giấy tờ và repo phải xong trong 21–24/12.
+2. **Ai cũng chờ nhau.** 21–24/12: TV3 không chờ TV2 (dùng dữ liệu giả), TV2 không chờ TV1
    (dùng nguồn giả). Ai cũng có việc chạy được một mình.
-3. **Để dồn đến cuối mới ghép.** Mốc ghép là **buổi 5**, và từ tuần 3 trở đi thứ 7 nào cũng
-   chạy thử chung — lỗi phát hiện sớm rẻ hơn nhiều lần.
-4. **Sửa code trong lúc báo cáo.** Đóng băng sau buổi 7. Buổi 8–10 sửa code là cách chắc
-   chắn nhất để bản demo trên lớp khác bản đã nộp.
+3. **Để dồn đến cuối mới ghép.** Mốc ghép là **26–27/12 (buổi 7)**, và từ 21/12 mỗi ngày
+   đều chạy thử chung — lỗi phát hiện sớm rẻ hơn nhiều lần.
+4. **Sửa code trong lúc báo cáo.** Đóng băng từ 6/1/2027. Buổi 8–10 (8–9/1, 14/1) sửa code
+   là cách chắc chắn nhất để bản demo trên lớp khác bản đã nộp.

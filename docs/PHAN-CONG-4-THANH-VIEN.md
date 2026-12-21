@@ -12,6 +12,9 @@ buổi 8, 9, 10 báo cáo (8/1, 9/1, 14/1/2027).**
 > buổi 9 = 9/1/2027 (hạn nộp báo cáo), buổi 10 = 14/1/2027. Code **đóng băng 6/1/2027**;
 > báo cáo + slide + video nộp **7/1/2027**. Chỗ ghi "Buổi 7" là việc làm trước khi đóng
 > băng (4–6/1); lịch theo ngày ở `KE-HOACH-NGAY-VA-TUAN-4-THANH-VIEN.md` mục 0.
+>
+> **Tuần 1–5 (buổi 1–5) chỉ học và làm thủ tục, đã qua; dự án bắt đầu thực sự từ tuần 6
+> (21/12/2026).**
 
 ---
 

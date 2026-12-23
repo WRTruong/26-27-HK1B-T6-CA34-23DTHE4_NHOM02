@@ -83,7 +83,7 @@ Không commit vào thư mục người khác. File dùng chung (`pom.xml`, `.git
 
 ## 4. Issue, commit, PR
 
-- Mỗi việc có Issue trước khi code: **1 assignee**, có label và milestone (`Tuần 3`…`Tuần 7`).
+- Mỗi việc có Issue trước khi code: **1 assignee**, có label và milestone (`Tuần 6`…`Tuần 8`, Issue #6–#15).
 - Commit theo Conventional Commits, chỉ 4 loại: `feat:`, `fix:`, `refactor:`, `docs:`.
   Một commit một việc, 30–90 dòng; commit nhỏ nhiều lần, không dồn ngày cuối.
 - Không commit `target/`, `*.class`, `*.jar`, `*.zip`, `.idea/`, `.vscode/`,

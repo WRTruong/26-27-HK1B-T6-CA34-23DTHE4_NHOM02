@@ -33,7 +33,7 @@ Repo mới: mở đầu bằng khung sườn, code viết lại từ đầu bằ
 - Mỗi việc (dù nhỏ) phải có Issue **trước khi code**.
 - Mỗi Issue gán cho **đúng 1 người** chịu trách nhiệm chính.
 - Mỗi Issue có ít nhất 1 label (`backend`, `frontend`, `database`, `docs`, `bug`,
-  `enhancement`) và thuộc 1 milestone (`Tuần 3` … `Tuần 7`).
+  `enhancement`) và thuộc 1 milestone (`Tuần 6` … `Tuần 8`).
 - PR ghi `Closes #<số>` để Issue tự đóng khi merge.
 
 ## 4. Commit

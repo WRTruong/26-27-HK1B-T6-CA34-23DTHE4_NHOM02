@@ -48,7 +48,7 @@ với phiếu thì dùng **tên**, đừng dùng số — nếu không sẽ tư�
 **Việc Git (trưởng nhóm — làm một lần ở buổi 2, sau đó duy trì mỗi tuần):**
 - Tạo repo, `.gitignore`, `README.md` khung, mời 3 người làm collaborator.
 - Bật bảo vệ `main` (cấm push trực tiếp, bắt buộc PR + 1 approve); tạo label, milestone
-  và Issue #1–#11. Mỗi Issue có nhánh riêng `feature/<MSSV>-issue-<số>-<tên>` từ `main`;
+  và Issue #6–#15. Mỗi Issue có nhánh riêng `feature/<MSSV>-issue-<số>-<tên>` từ `main`;
   sau khi merge thì xoá nhánh.
 - Là người **bấm merge** PR vào `main` sau khi có 1 approve (Rebase and merge hoặc
   Create a merge commit; không Squash and merge). Tác giả chỉ push và mở PR.
